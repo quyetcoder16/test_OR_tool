@@ -1,0 +1,9 @@
+Employee,M,T,W,T,F,S,S,M,T,W,T,F,S,S,M,T,W,T,F,S,S
+worker 0,O,M,M,A,M,O,A,M,O,A,M,N,N,O,O,A,M,A,O,N,N
+worker 1,O,M,N,N,A,M,A,A,M,A,A,O,O,A,A,M,A,O,N,N,O
+worker 2,M,A,O,O,M,A,M,O,N,N,A,A,A,M,M,O,M,M,A,M,M
+worker 3,M,A,O,M,A,O,A,A,A,O,O,N,N,A,A,A,O,M,N,N,O
+worker 4,A,A,A,O,N,N,O,M,A,M,A,A,O,O,A,A,A,O,M,O,A
+worker 5,A,O,M,M,N,N,O,A,M,N,N,O,A,O,O,N,N,A,O,A,A
+worker 6,A,O,A,A,O,N,N,N,O,M,O,M,M,A,M,M,N,N,A,O,O
+worker 7,N,N,N,A,O,A,O,O,A,O,M,M,N,N,N,O,O,A,M,A,A
